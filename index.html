@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clevision</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <header class="bg-blue-600 text-white">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-2xl font-bold">Clevision</h1>
+
+            <nav class="mt-3 md:mt-0">
+                <ul class="flex flex-col md:flex-row gap-3 md:gap-6 text-center">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section class="max-w-6xl mx-auto px-4 py-12">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-4">
+                        Web bulder
+                    </h2>
+
+                    <p class="text-gray-600 mb-6">
+                        for web design contact us
+                    </p>
+
+                    <button class="bg-blue-600 text-white px-5 py-2 rounded">
+                        Get Started
+                    </button>
+                </div>
+
+                <div class="md:w-1/2">
+                    <img
+                        src="data:image/jpeg;base64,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"
+                        alt="Hero Image"
+                        class="w-full rounded"
+                    >
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-6">
+        <div class="max-w-6xl mx-auto px-4 text-center space-y-2">
+            <h3 class="font-semibold">Clevision Technologies</h3>
+
+            <p>Email: web@clevision.com</p>
+            <p>Phone: 1234567890 </p>
+
+            <div class="flex justify-center gap-4">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+
+            <p class="text-sm">
+                © 2026 Clevision Technologies
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
